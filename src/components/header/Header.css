@@ -1,0 +1,30 @@
+.site_header {
+  display: flex;
+  align-items: center;
+}
+
+.site_header-logo {
+  padding-right: 394px;
+  color: rgba(83, 91, 78, 1);
+}
+
+.site_header-nav {
+  display: flex;
+}
+
+.site_header-nav ul {
+  display: flex;
+  gap: 167px;
+  margin-right: 339px;
+}
+
+.site_header-nav a {
+  font-size: 20px;
+  color: rgba(83, 91, 78, 1);
+}
+
+.site_header-btn {
+  border: none;
+  font-size: 20px;
+  color: rgba(83, 91, 78, 1);
+}

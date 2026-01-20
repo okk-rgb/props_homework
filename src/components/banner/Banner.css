@@ -1,0 +1,64 @@
+.title_text h2 {
+  font-size: 128px;
+  padding-left: 200px;
+  color: rgba(83, 91, 78, 1);
+}
+
+.title_text  h3 {
+  font-size: 128px;
+  padding-left: 384px;
+  padding-bottom: 84px;
+  color: rgba(83, 91, 78, 1);
+}
+
+
+
+.title_first-p {
+  font-size: 24ptx;
+  padding-bottom: 31px;
+  color: rgba(83, 91, 78, 1);
+  text-align: center;
+}
+
+.title_second-p {
+  width: 706px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 18px;
+  color: rgba(83, 91, 78, 1);
+  text-align: center;
+  padding-bottom: 58px;
+}
+
+.searchbar_wrapper {
+  display: flex;
+  align-items: center;
+  width: 566px;
+  height: 69px;
+  border: 2px solid rgba(83, 91, 78, 1);
+  border-radius: 50px;
+  padding: 0 10px;
+  gap: 15px;
+  margin: 0 auto;
+}
+
+
+
+input {
+  flex: 1;                
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: transparent;
+
+}
+
+.search_btn {
+  width: 188px;           
+  height: 100%;
+  border: none;
+  border-radius: 50px;
+  background-color: rgba(83, 91, 78, 1);
+  color: rgba(205, 214, 211, 1);
+  font-size: 20px;
+}
