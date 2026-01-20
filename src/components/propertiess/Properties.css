@@ -1,0 +1,43 @@
+.properties_title {
+  margin-bottom: 144px;
+}
+
+.properties_title h3{
+  width: 619px;
+  height: 192px;
+  font-size: 80px;
+  line-height: 120%;
+}
+
+
+.properties_title p {
+  font-size: 24px;
+  line-height: 100%;   
+  width: 459px;
+  padding-top: 53px;
+}
+
+
+.properties_cards {
+  display: flex;
+  gap: 63px;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  width: 250px;
+}
+
+.card h3{
+  font-size: 24px;
+  color: rgba(83, 91, 78, 1);
+  padding-left: 50px;
+  padding-bottom: 30px;
+}
+
+.card p {
+  font-size: 18px;
+  color: rgba(83, 91, 78, 1);
+  text-align: center;
+}
