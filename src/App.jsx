@@ -24,6 +24,8 @@ const props_cards = [
   }
 ]
 
+const ul_li = ['Property Listing', 'Property Search', 'Buyer Representation', 'Seller Representation', 'Rental Management', 'Lease Negotiation', 'Property Appraisal']
+
 const App = () => {
   return (
     <div>
@@ -43,7 +45,7 @@ const App = () => {
       <Properties props_h3={'Discover Our Properties'} props_p={'Discover A Place You’ll Love To Live'}  card={props_cards}/>
 
 
-      <Provide/>
+      <Provide provide_h3={'We Provide Innovative Solutions For You'} provide_p={'Discover A Place You’ll Love To Live'} ul_p={'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut tincidunt, mi ac fermentum congue, diam urna '}  lis={ul_li}/>
 
     </div>
   )

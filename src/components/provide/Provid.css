@@ -1,0 +1,44 @@
+
+
+.wrapper_title h3{
+  font-size: 80px;
+  line-height: 120%;
+  padding-bottom: 52px;
+}
+
+.wrapper_title p {
+  font-size: 24px;
+}
+
+.wrapper_uls {
+  display: flex;
+  gap: 84px;
+  align-items: center;
+  justify-content: center;
+}
+
+.uls_text {
+  text-align: center;
+  font-size: 18px;
+  padding-bottom: 52px;
+}
+
+.uls_text p {
+  width: 359px;
+  padding-bottom: 52px;
+}
+
+.uls_text a{
+  color: rgba(83, 91, 78, 1);
+}
+
+.uls_text li {
+  padding-bottom: 18px; 
+  font-size: 24px;
+}
+
+.uls_img img{
+  width: 418px;
+  height: 475px;
+
+}
