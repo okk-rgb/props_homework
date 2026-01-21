@@ -2,6 +2,7 @@ import Banner from './components/banner/Banner'
 import Header from './components/header/Header'
 import Perfect from './components/perfect/Perfect'
 import Properties from './components/propertiess/Properties'
+import Provide from './components/provide/Provide'
 
 const nav_link = ['Home', 'About']
 
@@ -40,6 +41,9 @@ const App = () => {
 
 
       <Properties props_h3={'Discover Our Properties'} props_p={'Discover A Place You’ll Love To Live'}  card={props_cards}/>
+
+
+      <Provide/>
 
     </div>
   )
